@@ -1,4 +1,5 @@
 ﻿{
     "MaxPages",
-    "RecordsPerQuery"
+    "RecordsPerQuery",
+    "ErrorOnAdditionalRecords"
 }
