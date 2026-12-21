@@ -191,6 +191,12 @@ shared CloudCompli.GetEducationInteractions = (Connection, optional options)
 shared CloudCompli.GetEducationInteractionsTable = (Connection, optional options) 
     => "#lib(GetEducationInteractionsTable)"(Connection, options);
 
+shared CloudCompli.GetEmailLogs = (Connection, optional options) 
+    => "#lib(GetEmailLogs)"(Connection, options);
+
+shared CloudCompli.GetEmailLogsTable = (Connection, optional options) 
+    => "#lib(GetEmailLogsTable)"(Connection, options);
+
 shared CloudCompli.GetEnforcementLevels = "#lib(GetEnforcementLevels)";
 
 shared CloudCompli.GetEnforcementLevelsTable = "#lib(GetEnforcementLevelsTable)";
@@ -311,6 +317,8 @@ shared CloudCompli.GetWeatherHydstraObsStationsTable = "#lib(GetWeatherHydstraOb
 
 shared CloudCompli.Lib.GetApiResponse = "#lib(GetApiResponse)";
 
+shared CloudCompli.Lib.GetCursorPagedApiResponse = "#lib(GetCursorPagedApiResponse)";
+
 shared CloudCompli.Lib.GetPagedApiResponse = "#lib(GetPagedApiResponse)";
 
 shared CloudCompli.Lib.Record.MapFields = "#lib(Record_MapFields)";
@@ -349,6 +357,7 @@ Datasets = [
     ConstructionLocations = (optional options) => CloudCompli.GetConstructionLocationsTable(Connection, options),
     DeficiencyLevels = () => CloudCompli.GetDeficiencyLevelsTable(Connection),
     EducationInteractions = (optional options) => CloudCompli.GetEducationInteractionsTable(Connection, options),
+    EmailLogs = (optional options) => CloudCompli.GetEmailLogsTable(Connection, options),
     EnforcementLevels = () => CloudCompli.GetEnforcementLevelsTable(Connection),
     Enforcements = (optional options) => CloudCompli.GetEnforcementsTable(Connection, options),
     FlowMeters = () => CloudCompli.GetFlowMetersTable(Connection),
@@ -402,6 +411,7 @@ DatasetsLabels = [
     ConstructionLocations = "Construction Locations",
     DeficiencyLevels = "Deficiency Levels",
     EducationInteractions = "Education Interactions",
+    EmailLogs = "Email Log (has options, ex: {""created_since"":""2026-01-01""})",
     EnforcementLevels = "Enforcement Levels",
     FlowMeters = "Flow Meters",
     FlowRecords = "Flow Records",

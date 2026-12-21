@@ -1,0 +1,4 @@
+﻿{
+    "MaxPages",
+    "RecordsPerQuery"
+}
