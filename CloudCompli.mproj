@@ -108,6 +108,12 @@
     <Content Include="lib\GetConstituentsTable.pq">
       <SubType>Content</SubType>
     </Content>
+    <Content Include="lib\GetCursorPagedApiResponse.pq">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="lib\GetCursorPagedApiResponse_OptionNames.pq">
+      <SubType>Content</SubType>
+    </Content>
     <Content Include="lib\GetDeficiencyLevels.pq">
       <SubType>Content</SubType>
     </Content>
@@ -118,6 +124,15 @@
       <SubType>Content</SubType>
     </Content>
     <Content Include="lib\GetEducationInteractionsTable.pq">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="lib\GetEmailLogs.pq">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="lib\GetEmailLogsTable.pq">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="lib\GetEmailLogs_QueryOptionNames.pq">
       <SubType>Content</SubType>
     </Content>
     <Content Include="lib\GetEnforcementLevels.pq">
